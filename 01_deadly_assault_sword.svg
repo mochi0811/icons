@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <!-- Background tile -->
+  <rect width="64" height="64" fill="#18181B"/>
+  <!-- Subtle ZZZ diagonal tech bands -->
+  <g opacity="0.35">
+    <polygon points="-8,24 24,-8 36,-8 -8,36" fill="#232328"/>
+    <polygon points="16,64 64,16 64,28 28,64" fill="#232328"/>
+  </g>
+  <!-- Deadly Assault: Stylized Tactical Sword -->
+  <!-- Blade outer silhouette (neon lime) -->
+  <polygon points="52.5,11.5 49,25 31.5,42.5 21.5,32.5 39,15" fill="#D8FA00"/>
+  <!-- Upper kinetic highlight facet (white) -->
+  <polygon points="52.5,11.5 39,15 24,30 27.2,33.2 46.5,14.5" fill="#FFFFFF"/>
+  <!-- Sharp ZZZ geometric fuller cut -->
+  <polygon points="40.5,20.5 43.2,23.2 32.2,34.2 29.5,31.5" fill="#18181B"/>
+  <!-- Chunky notched crossguard (white) separated by clean 2.5px gap from blade -->
+  <polygon points="16.5,31.5 32.5,47.5 28.8,51.2 12.8,35.2" fill="#FFFFFF"/>
+  <!-- Grip (white) -->
+  <polygon points="19.5,42 23.5,46 17.5,52 13.5,48" fill="#FFFFFF"/>
+  <!-- Pommel diamond (neon lime) with crisp gap -->
+  <polygon points="13.5,48.5 16.5,51.5 12.5,55.5 9.5,52.5" fill="#D8FA00"/>
+</svg>
